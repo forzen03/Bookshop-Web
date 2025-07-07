@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FAQ | Bookmark IT Books</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #222831;
+      color: #ffffff;
+    }
+
+    header {
+      background: url(BG-about-Us.png) no-repeat center/cover;
+      padding: 80px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+       margin-top: 30px; 
+       font-size:50px;
+      animation: fadeInDown 1s ease-out;
+    }
+   
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ===== FAQ Section Styles ===== */
+    .faq-section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background: #393e46;
+      border-radius: 10px;
+    }
+
+    .faq-section h2 {
+      color: #33d1ca;
+      margin-bottom: 30px;
+      text-align: center;
+      font-size: 34px;
+    }
+
+    .faq-item {
+      margin-bottom: 25px;
+      border-bottom: 1px solid #4a4f57;
+      padding-bottom: 20px;
+    }
+
+    .faq-question {
+      color: #33d1ca;
+      font-size: 20px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-question::after {
+      content: '+';
+      font-size: 24px;
+    }
+
+    .faq-question.active::after {
+      content: '-';
+    }
+
+    .faq-answer {
+      color: #eeeeee;
+      line-height: 25px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+    }
+
+    /* ===== Footer Styles ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #ffffff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+       color: #33d1ca;
+    }
+
+    @media (max-width: 768px) {
+      .faq-section {
+        padding: 20px;
+      }
+      
+      .faq-question {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+    <!-- Page Header -->
+  <header>
+    <h1>FAQ</h1>
+    <p>Find answers to common questions about our IT books collection</p>
+  </header>
+
+    <!-- FAQ Content Section -->
+  <section class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+    
+    <div class="faq-item">
+      <div class="faq-question">How do I search for specific IT books?</div>
+      <div class="faq-answer">
+        <p>You can use our advanced search feature to find books by title, author, technology (like Python, Java, etc.), or publication date. We also have filters for difficulty level (beginner, intermediate, advanced).</p>
+      </div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">Can I download eBooks or are they physical only?</div>
+      <div class="faq-answer">
+        <p>We offer both options! Most of our IT books are available in digital format (PDF, ePub) for immediate download, and many are also available as physical copies with shipping options.</p>
+      </div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">Do you offer books for absolute beginners in programming?</div>
+      <div class="faq-answer">
+        <p>Yes! We have a special "Getting Started" collection with books specifically designed for beginners with no prior programming experience. These books start from the very basics.</p>
+      </div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">How often is your IT books collection updated?</div>
+      <div class="faq-answer">
+        <p>We update our collection weekly with new releases and the latest editions. For fast-changing technologies like AI and blockchain, we prioritize getting the most current materials.</p>
+      </div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">Are there any subscription plans for unlimited access?</div>
+      <div class="faq-answer">
+        <p>Yes, we offer a "Tech Pro" subscription that gives you unlimited access to our entire digital library, including early access to new releases and exclusive content.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">What payment methods do you accept?</div>
+      <div class="faq-answer">
+        <p>We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and cryptocurrency (Bitcoin, Ethereum). All transactions are secured with SSL encryption for your safety.</p>
+      </div>
+    </div>
+  </section>
+
+   <!-- Page Footer -->
+  <footer>
+    <div style="margin-bottom: 10px;">
+      <a href="Home-page.html">Home</a>
+      <a href="About-Us.html">About Us</a>
+      <a href="Contact-Us.html">Contact Us</a>
+      <a href="FAQ.html">FAQ</a>
+      <a href="Blog.html">Blog</a>
+      <a href="Gallery page .html">Gallery</a>
+      <a href="case studies.html">Case Studies</a>
+    </div>
+    &copy; 2025 Bookmark. All Rights Reserved.
+  </footer>
+
+  <script>
+    // JavaScript for FAQ functionality
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', () => {
+        question.classList.toggle('active');
+        const answer = question.nextElementSibling;
+        if (question.classList.contains('active')) {
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        } else {
+          answer.style.maxHeight = '0';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

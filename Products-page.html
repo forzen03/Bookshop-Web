@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Products</title>
+    <style>
+        body{
+        background-color:#222831;
+        height: fit-content;
+        }
+        h1{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 50px;
+        padding-left: 50px;
+        color: #ffffff;
+        border-bottom: #33d1ca solid 2px;
+        padding-bottom: 10px;
+    }
+
+    #divHeader{
+        background: linear-gradient(to right, #222831, #00ADB5);
+        width: 1800px;
+        margin: auto;
+        margin-top: 50px;
+        height: 150px;
+        border-radius: 20px;
+    }
+    
+    #divHeader-logo{
+        height: 150px;
+        width: 150px;
+        background-image: url(Images/logo_Image.png);
+        background-size: 100%;
+        float: left;
+    }
+    
+    #divHeader-navigator{
+        margin-top: 60px;
+        margin-left: 400px;
+        height: 50px;
+        float: left;
+        
+    }
+
+    #divHeader-navigator a{
+        padding-right: 150px;
+    }
+    #divBTN:hover{
+        background-color: rgb(3, 210, 251);
+    }
+    #Containers{
+        display: flex;
+        height: 450px;
+        border-bottom: silver solid 15px;
+        
+    }
+    #Containers img{
+        transition: transform 0.3s ease;
+    }
+    #Containers img:hover{
+        transform: scale(1.1);
+        
+    }
+    .book{
+        display: block;
+        margin: 0px auto;
+        width: 220px;
+        height: 450px;
+        background-color: #222831;
+    }
+    .book h3{
+        color: #ffffff;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    .book a{
+        background-color: #33d1ca;
+        border-radius: 20px;
+        padding: 10px;
+        margin-left: 20px;
+    }
+    .book a:hover{
+        color: #222831;
+        background-color: #ffffff;
+    }
+    #footerDiv{
+    background-color: #393E46;
+    height: 100px;
+    margin-top: 100px;
+    border-radius: 20px;
+    padding: 20px;
+    width:95%;
+    margin-left: auto;
+    margin-right: auto;
+    }
+    #linksFooter{
+        float: right;
+        margin-top: 40px;
+        margin-right: 100px;
+    }
+    #linksFooter a{
+    color: #ffffff;
+    margin-left: 300px;
+    margin-right: 50px;
+    text-decoration: none;
+    }
+    #footerDivImg{
+        float: left;
+    }
+    #footerDivImg img{
+        width: 100px;
+        
+    }
+    #linksFooter a:hover{
+        color: #00ADB5;
+    }
+    a{
+        font-size:30px;
+        color: #ffffff;
+        font-family: Arial, Helvetica, sans-serif;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    a:hover{
+        color: #222831;
+    }
+    </style>
+</head>
+<body>
+    <div>
+        <div id="divHeader">
+            <!--div logo-->
+            <div id="divHeader-logo"></div>
+            <!--div links-->
+            <div id="divHeader-navigator">
+                <a href="Home-page.html">Home</a>
+                <a href="About-Us.html">About us</a>
+                <a href="FAQ.html">FAQ</a>
+                <a href="Blog.html">Blog</a>
+            </div>
+            
+        </div>
+        <!--first container-->
+        <h1>Crime :</h1>
+        <div id="Containers">
+            <div class="book"><img src="Images/products/crime_1.PNG"><h3>The Art Thief</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/crime_2.PNG"><h3>We Solve Murders</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/crime_3.PNG"><h3>Nightwatching</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/crime_4.PNG"><h3>The Alaska Sanders..</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/crime_5.PNG"><h3>Killer Instinct</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/crime_6.PNG"><h3>Holmes, Marple & Poe</h3><a href="">Read More</a></div>
+        </div>
+
+        <!--Second Container-->
+        <h1>Family :</h1>
+        <div id="Containers" >
+            <div class="book"><img src="Images/products/family_1.PNG"><h3>Fun for the..</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/family_2.PNG"><h3>Familiaris</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/family_3.PNG"><h3>The Garden</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/family_4.PNG"><h3>The Rival</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/family_5.PNG"><h3>Summerlost</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/family_6.PNG"><h3>Holmes, Marple & Poe</h3><a href="">Read More</a></div>
+        </div>
+
+        <!--Third Container-->
+        <h1>History :</h1>
+        <div id="Containers">
+            <div class="book"><img src="Images/products/history_1.PNG"><h3>The Wealth of Shadows</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/history_2.PNG"><h3>The Wide Wide Sea</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/history_3.PNG"><h3>King: A Life</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/history_4.PNG"><h3>Eighty Days</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/history_5.PNG"><h3>Colonel Roosevelt</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/history_6.PNG"><h3>The 100 Greats: 100 hundred..</h3><a href="">Read More</a></div>
+        </div>
+
+        <!--Fourth Container-->
+        <h1>IT :</h1>
+        <div id="Containers">
+            <div class="book"><img src="Images/products/IT_1.webp"><h3>Programming for ..</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/IT_2.PNG"><h3>Intro to Algorithms</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/IT_3.jpg"><h3>Clean Code</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/IT_4.PNG"><h3>Clean Architechture</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/IT_5.PNG"><h3>Intro to JAVA</h3><a href="">Read More</a></div>
+            <div class="book"><img src="Images/products/IT_6.PNG"><h3>The Age Of AI</h3><a href="">Read More</a></div>
+        </div>
+
+        <div id="footerDiv">
+            <!--linksFooter-->
+            <div id="linksFooter">
+                <a href="Contact-Us.html" >Contact Us</a>
+                <a href="case studies.html">Case Studies</a>
+                <a href="Gallery page .html">Gallery</a>
+            </div>
+            <div id="footerDivImg"><img src="Images/footerLogo.png"></div>
+        </div>
+    </div>
+</body>
+</html>

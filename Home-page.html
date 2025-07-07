@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Home</title>
+</head>
+<style>
+    
+    body{
+        background-color:#222831;
+    }
+    h1{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 50px;
+    }
+    #mainDiv{
+        width: 100%;
+    }
+    #divHeader{
+        background: linear-gradient(to right, #222831, #00ADB5);
+        width: 1800px;
+        margin: auto;
+        margin-top: 50px;
+        height: 150px;
+        border-radius: 20px;
+    }
+
+    #divHeader-logo{
+        height: 150px;
+        width: 150px;
+        background-image: url(Images/logo_Image.png);
+        background-size: 100%;
+        float: left;
+    }
+    
+    #divHeader-navigator{
+        margin-top: 60px;
+        margin-left: 400px;
+        height: 50px;
+        float: left;
+        
+    }
+
+    #divHeader-navigator a{
+        padding-right: 150px;
+    }
+
+    #divBTN{
+        float: right;
+        padding: 20px 30px;
+        margin-top: 40px;
+        margin-right: 15px;
+        background-color: #33d1ca;
+        border-radius: 50px;
+        box-shadow:
+        0 0 30px rgba(0, 255, 255, 0.5),
+        0 0 60px rgba(0, 255, 255, 0.2),
+        0 0 90px rgba(0, 255, 255, 0.3);
+    }
+    #contentDiv{
+        margin: 20px;
+        height: 500px;
+        margin-right: 50px;
+    }
+    #featuredDiv{
+        color: #ffffff;
+        height: fit-content;
+        width: fit-content;
+        margin-top: 25px;
+        padding-top: 130px;
+        padding-left: 200px;
+        float: left;
+    }
+    #featuredDiv a{
+        background-color: #33d1ca;
+        color: #ffffff;
+        padding: 10px 20px;
+        font-size: 20px;
+    }
+    #imgsDiv{
+        border-left: #00ADB5 solid 3px;
+        width: 800px;
+        float: right;
+        height: 400px;
+        margin-right: 25px;
+        margin-top: 25px;
+        padding-top: 100px;
+        padding-left: 200px;
+    }
+    #bookImgs{
+        width: 200px;
+    }
+    #cleanCodeImg{
+        width: 150px;
+    }
+    #footerDiv{
+    background-color: #393E46;
+    height: 100px;
+    margin-top: 50px;
+    border-radius: 20px;
+    padding: 20px;
+    width:95%;
+    margin-left: auto;
+    margin-right: auto;
+    }
+
+    
+    #linksFooter{
+        float: right;
+        margin-top: 40px;
+        margin-right: 100px;
+    }
+    #linksFooter a{
+    color: #ffffff;
+    margin-left: 300px;
+    margin-right: 50px;
+    text-decoration: none;
+    }
+    #footerDivImg{
+        float: left;
+    }
+    #footerDivImg img{
+        width: 100px;
+    }
+    a{
+        font-size:30px;
+        color: #ffffff;
+        font-family: Arial, Helvetica, sans-serif;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    a:hover{
+        color: #222831;
+    }
+    #linksFooter a:hover{
+        color: #00ADB5;
+    }
+    #contentDiv a:hover{
+        background-color: #393E46;
+    }
+</style>
+<body>
+    <!--div main-->
+    <div id="mainDiv">
+        <!--Header-->
+        <div id="divHeader">
+            <!--div logo-->
+            <div id="divHeader-logo"></div>
+            <!--div links-->
+            <div id="divHeader-navigator">
+                <a href="Home-page.html">Home</a>
+                <a href="About-Us.html">About us</a>
+                <a href="FAQ.html">FAQ</a>
+                <a href="Blog.html">Blog</a>
+            </div>
+            <!--div BTN-->
+            <div id="divBTN">
+                <a href="Login-SignUp-page.html">Join Us</a>
+            </div>
+        </div>
+        <!--content-->
+        <div id="contentDiv">
+            <!--paragraph featured div-->
+            <div id="featuredDiv">
+                <h1>Featured books of the <br><b>Month</b></h1>
+                <a href="Products-page.html">See More</a>
+            </div>
+            <!--images of featured Books-->
+            <div id="imgsDiv">
+                <img src="Images/Books/cleanArch.png" id="bookImgs">
+                <img src="Images/Books/CleanCode.jpg" id="cleanCodeImg">
+                <img src="Images/Books/intro to algo.png" id="bookImgs">
+                <img src="Images/Books/Programming-for-Problem-Solving.webp" id="bookImgs">
+            </div>
+        </div>
+        <!--Footer-->
+        <div id="footerDiv">
+            <!--linksFooter-->
+            <div id="linksFooter">
+                <a href="Contact-Us.html" >Contact Us</a>
+                <a href="case studies.html">Case Studies</a>
+                <a href="Gallery page .html">Gallery</a>
+            </div>
+            <div id="footerDivImg"><img src="Images/footerLogo.png"></div>
+        </footer>
+    </div>
+</body>
+</html>

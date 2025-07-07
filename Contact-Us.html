@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | Book Store</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #222831;
+      color: #ffffff;
+    }
+
+  
+
+    header {
+      background: url(BG-Contact-Us.avif) no-repeat center/cover;
+      padding: 80px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+       font-size:50px;
+      animation: fadeInDown 1s ease-out; /* حركة نزول للعنوان */
+
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);/* يبدأ أعلى ويختفي */
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);/* ينزل إلى مكانه الطبيعي */
+      }
+    }
+    /* ===== Main Content Section ===== */
+    .contact-section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #393e46;
+      border-radius: 10px;
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+     /* Contact Information Section */
+    .contact-info {
+      flex: 1;
+    }
+
+    .contact-info h2 {
+      margin-bottom: 20px;
+      color: #33d1ca;
+    }
+
+    .contact-info p {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+     /* Contact Form Section */
+    .contact-form {
+      flex: 1;
+    }
+
+    .contact-form h2 {
+      color: #33d1ca;
+      margin-bottom: 10px;
+    }
+    /* Form Input Styles */
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      background-color: #eeeeee;
+      color: #000;
+    }
+     /* Submit Button Styles */
+    .contact-form button {
+      padding: 12px 20px;
+      background: #33d1ca;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    /* Button Hover Effect */
+    .contact-form button:hover {
+      background: #2bbab4;
+    }
+    /* ===== Footer Styles ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #ffffff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+      color: #33d1ca;
+    }
+    
+     /* ===== Mobile Responsiveness ===== */
+    @media (max-width: 768px) {
+      .contact-section {
+        flex-direction: column;
+      }
+    }
+   
+
+  </style>
+</head>
+<body>
+    <!-- Page Header -->
+  <header>
+    <h1>Contact Us</h1>
+    <p>We are here to help you anytime with your favorite books!</p>
+  </header>
+    <!-- Main Content -->
+  <section class="contact-section">
+     <!-- Contact Info Column -->
+    <div class="contact-info">
+      <h2>Contact Information</h2>
+      <p><strong>📍 Address:</strong> Amman, Jordan</p>
+      <p><strong>📞 Phone:</strong> 0799999999</p>
+      <p><strong>✉️ Email:</strong> support@bookstore.com</p>
+    </div>
+     <!-- Contact Form Column -->
+    <div class="contact-form">
+      <h2>Send a Message</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required/>
+        <input type="email" placeholder="Email Address" required/>
+        <textarea rows="5" placeholder="Write your message here..." required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+   <!-- Page Footer -->
+  <footer>
+   
+    <div style="margin-bottom: 10px;">
+      <a href="Home-page.html">Home</a>
+      <a href="About-Us.html">About Us</a>
+      <a href="Contact-Us.html">Contact Us</a>
+      <a href="FAQ.html">FAQ</a>
+      <a href="Blog.html">Blog</a>
+      <a href="Gallery page .html">Gallery</a>
+      <a href="case studies.html">Case Studies</a>
+    </div>
+    &copy; 2025 Bookmark. All Rights Reserved.
+  </footer>
+</body>
+</html>

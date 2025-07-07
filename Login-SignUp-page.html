@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Login/SignUp</title>
+</head>
+<style>
+    body {
+        background-color: #222831;
+    }
+    #container {
+        width: 30%;
+        margin: auto;
+        margin-top: 150px;
+        height: fit-content;
+        background: linear-gradient(to bottom right, #00ADB5, #393E46);
+        border-radius: 20px;
+        padding: 30px;
+        box-shadow:
+        0 0 30px rgba(0, 255, 255, 0.5),
+        0 0 60px rgba(0, 255, 255, 0.3),
+        0 0 90px rgba(0, 255, 255, 0.2);
+    }
+    #switchButtons {
+        width: 70%;
+        text-align: center;
+        margin-top: 50px;
+        margin-right:60px;
+        float: right;
+    }
+
+    #switchButtons button {
+        
+        margin: 10px;
+        padding: 10px 20px;
+        font-size: 18px;
+        background-color: #33d1ca;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    #logoDiv{
+        width: 100px;
+    }
+    #logoDiv img{
+        width: 150px;
+    }
+    .formContainer {
+        padding: 20px;
+        text-align: center;
+        color: white;
+    }
+    .formContainer input {
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 8px;
+        border: none;
+    }
+    .formContainer button {
+        
+        background-color: #33d1ca;
+        padding: 10px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        color: white;
+        cursor: pointer;
+    }
+    button:hover{
+        background-color: #222831;
+    }
+    #switchButtons button:hover{
+        background-color: #222831;
+    }
+</style>
+<script>
+    
+    function showForm(formId) {
+        document.getElementById('loginForm').style.display = 'none';
+        document.getElementById('signupForm').style.display = 'none';
+        document.getElementById(formId).style.display = 'block';
+    }
+    function goToHomePage() {
+        window.location.href = "Home-page.html";
+    }
+</script>
+
+<body>
+    <div id="container">
+        <!--Login/Sign Up buttons-->
+        <div id="switchButtons">
+            <button onclick="showForm('loginForm')">Login</button>
+            <button onclick="showForm('signupForm')">Sign Up</button>
+        </div>
+        <!--logo image-->
+        <div id="logoDiv"><img src="Images/logo_Image.png"></div>
+        <!-- Login Form -->
+        <div id="loginForm" class="formContainer">
+            <h2>Login</h2>
+                <input type="text" placeholder="Username"/>
+                <input type="password" placeholder="Password"/>
+                <button  onclick="goToHomePage()">Login</button>
+        </div>
+
+        <!-- Sign Up Form -->
+        <div id="signupForm" class="formContainer" style="display: none;">
+            <h2>Sign Up</h2>
+            <input type="text" placeholder="Username" />
+            <input type="email" placeholder="Email" />
+            <input type="password" placeholder="Password" />
+            <input type="password" placeholder="Confirm Password" />
+            <button  onclick="goToHomePage()">Sign Up</button>
+        </div>
+
+    </div>
+</body>
+
+</html>

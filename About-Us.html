@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Book Store</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #222831;
+      color: #ffffff;
+      
+    }
+
+    header {
+      background: url(BG-About-Us.jpg) no-repeat center/cover;
+      padding: 80px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size:50px;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ===== About Us Content Styles ===== */
+    .about-section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 40px;
+      background: #393e46;
+      border-radius: 10px;
+    }
+
+    .about-section h2 {
+      color: #33d1ca;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .about-section p {
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    .team-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .team-member {
+      text-align: center;  
+      flex: 1;
+      min-width: 250px;
+      background: #2c3e50;
+      padding: 20px;
+      border-radius: 8px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease; 
+
+    }
+    .team-member:hover {
+      transform: translateY(-10px); 
+      box-shadow: 0 10px 20px  rgba(0, 0, 0, 0.3);
+    }
+    .team-member h3 {
+      color: #e9e9e9;
+      margin-bottom: 10px;
+    }
+
+    .team-member p {
+      color: #00ADB5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #ffffff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+       color: #33d1ca;
+    }
+
+    @media (max-width: 768px) {
+      .team-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Page Header -->
+  <header>
+    <h1>About Us</h1>
+    <p>Get to know our team and our story</p>
+  </header>
+
+  <!-- Main Content - About Us Section -->
+  <section class="about-section">
+    <h2>Our Story</h2>
+    <p>In a world where technology evolves every day, access to quality IT knowledge is more important than ever. That's why we created Bookmark- a specialized bookstore focused solely on Information Technology books.
+    Whether you're a student, a professional, or a tech enthusiast, our goal is to provide you with trusted, high-quality books that support your learning journey and fuel your passion for tech.
+     At Bookmark, we believe that the right book can change everything.</p>
+    
+    <h2>Our Team</h2>
+    
+    <div class="team-container">
+      <div class="team-member">
+        <h3>Husam Fares</h3>
+        <p>Team Member</p>
+        <p style="color: #ffffff;">Primary Contributions:</p>
+        <p>About us page</p>
+        <p>FAQ page</p>
+        <p>Contact Us page</p>
+      </div>
+      
+      <div class="team-member">
+        <h3>Baraa Sbeah</h3>
+        <p>Team Member</p>
+        <p style="color: #ffffff;">Primary Contributions:</p>
+        <p>Gallery page</p>
+        <p>Case Studies page</p>
+        <p>Blog page</p>
+      </div>
+      
+      <div class="team-member">
+        <h3>Noor Jaradat</h3>
+        <p>Team Member</p>
+        <p style="color: #ffffff;">Primary Contributions:</p>
+        <p>Home page</p>
+        <p>Login/Signup page</p>
+        <p>Products page</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page Footer  -->
+  <footer>
+    <div style="margin-bottom: 10px;">
+      <a href="Home-page.html">Home</a>
+      <a href="About-Us.html">About Us</a>
+      <a href="Contact-Us.html">Contact Us</a>
+      <a href="FAQ.html">FAQ</a>
+      <a href="Blog.html">Blog</a>
+      <a href="Gallery page .html">Gallery</a>
+      <a href="case studies.html">Case Studies</a>
+    </div>
+    &copy; 2025 Bookmark. All Rights Reserved.
+  </footer>
+</body>
+</html>
